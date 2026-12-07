@@ -75,7 +75,7 @@ window.PORTFOLIO = {
       team_members: [
         { name: "Mylène Ha-Poidevin", role: "Character Artist", photo: "media/castor/team/mylene.webp", linkedin: "https://www.linkedin.com/in/mylene-ha-poidevin/" },
         { name: "Allan Goniak", role: "Enviro/Props Artist & Texture Artist", photo: "media/castor/team/allan.webp", linkedin: "https://www.linkedin.com/in/allan-goniak-267044307/" },
-        { name: "Anaïs Lacoste", role: null, photo: "media/castor/team/anais.webp", linkedin: "https://www.linkedin.com/in/ana%C3%AFs-lacoste-891315225/" },
+        { name: "Anaïs Lacoste", role: "VFX Artist", photo: "media/castor/team/anais.webp", linkedin: "https://www.linkedin.com/in/ana%C3%AFs-lacoste-891315225/" },
         { name: "Chloé Stagnitto", role: "Enviro/Props Artist", photo: "media/castor/team/chloe.webp", linkedin: "https://www.linkedin.com/in/chlo%C3%A9-stagnitto-0aa837345/" },
         { name: "Clémentine Guillaume", role: "Concept Artist & Character Artist", photo: "media/castor/team/clementine.webp", linkedin: "https://www.linkedin.com/in/clementine-guillaume-545ab522a/" },
         { name: "Guillaume Soyez-Martin", role: "Creative Director, System Designer & Narrative Designer", photo: "media/castor/team/guillaume.webp", linkedin: "https://www.linkedin.com/in/guillaume-soyez-martin-71a863253/" },
