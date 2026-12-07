@@ -973,6 +973,8 @@ main {
 
 @media (max-width: 640px) {
   .pdfv-thumbs { display: none; }
+  .pdfv-bar { flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
+  .pdfv-tools { flex-wrap: wrap; }
   .pdfv-nav { width: 34px; height: 48px; font-size: 30px; }
   .pdfv-btn { font-size: 15px; padding: 4px 9px; }
   .pdfv-count { font-size: 19px; }
@@ -1105,9 +1107,9 @@ a.member:hover .member-in, a.member:focus-visible .member-in { color: var(--nigh
 .car-stage.r-strip .car-count { top: 4px; font-size: 12px; }
 .car:focus-visible { outline: 2px dashed var(--violet); outline-offset: 4px; }
 
-/* zoom plein écran du global layout */
+/* zoom du global layout, ajusté à l'écran */
 .car-stage.r-strip .car-img { cursor: zoom-in; }
-.zoom { position: fixed; inset: 0; z-index: 1000; background: rgba(20, 12, 40, .92); display: flex; align-items: center; }
-.zoom-scroll { width: 100%; overflow-x: auto; overflow-y: hidden; }
-.zoom-scroll img { display: block; height: min(85vh, 711px); width: auto; max-width: none; margin: 0 auto; cursor: default; }
+.zoom { position: fixed; inset: 0; z-index: 1000; background: rgba(20, 12, 40, .92); display: flex; align-items: center; justify-content: center; padding: 70px 2vw; }
+.zoom-scroll { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.zoom-scroll img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; cursor: default; }
 .zoom-x { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border: 2px solid #fff; background: var(--violet); color: #fff; font-size: 22px; cursor: pointer; }
