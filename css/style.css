@@ -732,7 +732,7 @@ main {
   font-weight: 700;
   font-size: 28px;
 }
-.p-info b { color: #e9d9f7; } /* lilas éclairci : lisible sur le violet */
+.p-info b { color: var(--white); }
 .p-info .p-list li::before { color: var(--lilac); }
 .p-pills { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-content: start; }
 .pill-box { display: flex; flex-direction: column; align-items: stretch; gap: 6px; text-align: center; }
