@@ -89,19 +89,21 @@ window.PORTFOLIO = {
       ],
       media: {
         flow: [
-          { src: "media/castor/gallery/storyboard_1.webp", cap: { fr: "Storyboard du niveau, réalisé avec la concept artist (première version)", en: "Level storyboard, made with the concept artist (first version)" } },
-          { src: "media/castor/gallery/storyboard_2.webp", cap: { fr: "Storyboard du niveau, réalisé avec la concept artist (version finale)", en: "Level storyboard, made with the concept artist (final version)" } }
+          { src: "media/castor/gallery/storyboard_2.webp", cap: { fr: "Storyboard du niveau, réalisé avec la concept artist", en: "Level storyboard, made with the concept artist" } }
         ],
         layout: [{ src: "media/castor/gallery/layout_ps.webp", cap: { fr: "Réalisation d'un panneau de layout sur Photoshop", en: "Working on a layout panel in Photoshop" } }],
         layoutWide: [
+          { src: "media/castor/gallery/layout_panel_12.webp", cap: { fr: "Panneau de layout 1.2 et sa légende", en: "Layout panel 1.2 with its legend" } },
+          { src: "media/castor/gallery/layout_panel_13.webp", cap: { fr: "Panneau de layout 1.3 et sa légende", en: "Layout panel 1.3 with its legend" } },
+          { src: "media/castor/gallery/layout_panel_14.webp", cap: { fr: "Panneau de layout 1.4 et sa légende", en: "Layout panel 1.4 with its legend" } },
+          { src: "media/castor/gallery/layout_panel_15.webp", cap: { fr: "Panneau de layout 1.5 et sa légende", en: "Layout panel 1.5 with its legend" } },
           { src: "media/castor/gallery/layout_panel_20.webp", cap: { fr: "Panneau de layout 2.0 et sa légende", en: "Layout panel 2.0 with its legend" } },
+          { src: "media/castor/gallery/layout_panel_26.webp", cap: { fr: "Panneau de layout 2.6 et sa légende", en: "Layout panel 2.6 with its legend" } },
+          { src: "media/castor/gallery/layout_panel_27.webp", cap: { fr: "Panneau de layout 2.7 et sa légende", en: "Layout panel 2.7 with its legend" } },
+          { src: "media/castor/gallery/layout_panel_28.webp", cap: { fr: "Panneau de layout 2.8 et sa légende", en: "Layout panel 2.8 with its legend" } },
           { src: "media/castor/gallery/layout_panel_29.webp", cap: { fr: "Panneau de layout 2.9 et sa légende", en: "Layout panel 2.9 with its legend" } }
         ],
-        layoutStrip: [
-          { src: "media/castor/gallery/layout_strip_1.webp", cap: { fr: "Layout final : terrain et eau", en: "Final layout: terrain and water" } },
-          { src: "media/castor/gallery/layout_strip_2.webp", cap: { fr: "Layout final : objets à collecter", en: "Final layout: collectibles" } },
-          { src: "media/castor/gallery/layout_strip_3.webp", cap: { fr: "Layout final : énigmes et événements", en: "Final layout: puzzles and events" } }
-        ],
+        layoutStrip: [{ src: "media/castor/gallery/layout_gpe.webp", cap: { fr: "Layout global du niveau et sa légende", en: "Global layout of the level with its legend" } }],
         blockout: [
           { src: "media/castor/gallery/blockout_1.webp", cap: { fr: "Blockout sous Unreal Engine : premiers morceaux", en: "Blockout in Unreal Engine: first pieces" } },
           { src: "media/castor/gallery/blockout_2.webp", cap: { fr: "Blockout sous Unreal Engine : fusion des morceaux", en: "Blockout in Unreal Engine: merging the pieces" } },

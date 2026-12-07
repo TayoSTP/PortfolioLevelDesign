@@ -360,12 +360,9 @@
         (list[0].cap ? "<figcaption>" + esc(list[0].cap) + "</figcaption>" : "") + "</figure>";
     };
 
-    // 5. documentation : moodboard + intentions (réf. Jedi DLC)
+    // 5. documentation + LDD fusionnés : texte puis visionneuse PDF
     h += '<section class="p-sec">' + secTitle(t(U.documentation), "right") +
-      '<div class="p-split rev">' + media("r4x3", t(U.moodboard)) + "<div>" + (T.documentation ? body("documentation") : text(LOREM.p1) + list(LOREM.bullets) + text(LOREM.p3)) + "</div></div></section>";
-
-    // 5 bis. document consultable dans la page (visionneuse PDF)
-    h += '<section class="p-sec">' + secTitle(t(U.ldd), "center") + '<p class="p-thanks">' + esc(t(U.lddSub)) + "</p>" +
+      (T.documentation ? body("documentation") : text(LOREM.p1)) + '<p class="p-thanks">' + esc(t(U.lddSub)) + "</p>" +
       pdfViewer(p.pdf || D.site.placeholderPdf, p.title) + "</section>";
 
     // 6. flow du niveau

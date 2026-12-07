@@ -1090,7 +1090,7 @@ a.member:hover .member-in, a.member:focus-visible .member-in { color: var(--nigh
 /* encarts d'images des pages projet (une image, ou carrousel si plusieurs) */
 .car-stage { position: relative; width: 100%; overflow: hidden; border: 3px solid var(--night); background: var(--night); touch-action: pan-y; user-select: none; }
 .car-img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.r-strip { aspect-ratio: 8000 / 711; }
+.r-strip { aspect-ratio: 4000 / 756; }
 .car-stage.r-strip .pdfv-nav { width: 30px; height: 40px; font-size: 26px; }
 .car-count {
   position: absolute; top: 8px; right: 8px;
