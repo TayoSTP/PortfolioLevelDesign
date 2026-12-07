@@ -1086,3 +1086,16 @@ a.member { display: block; text-decoration: none; color: inherit; }
 .member-in { display: block; margin-top: 4px; font-family: var(--f-title); font-weight: 700; font-size: 14px; color: var(--violet); }
 a.member:hover .member-card, a.member:focus-visible .member-card { background: var(--lilac); }
 a.member:hover .member-in, a.member:focus-visible .member-in { color: var(--night); }
+
+/* encarts d'images des pages projet (une image, ou carrousel si plusieurs) */
+.car-stage { position: relative; width: 100%; overflow: hidden; border: 3px solid var(--night); background: var(--night); touch-action: pan-y; user-select: none; }
+.car-img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.r-strip { aspect-ratio: 8000 / 711; }
+.car-stage.r-strip .pdfv-nav { width: 30px; height: 40px; font-size: 26px; }
+.car-count {
+  position: absolute; top: 8px; right: 8px;
+  padding: 2px 8px; background: var(--night); color: var(--white);
+  font-family: var(--f-title); font-weight: 700; font-size: 15px; border: 1px solid var(--white);
+}
+.car-stage.r-strip .car-count { top: 4px; font-size: 12px; }
+.car:focus-visible { outline: 2px dashed var(--violet); outline-offset: 4px; }

@@ -87,6 +87,33 @@ window.PORTFOLIO = {
         { name: "Yaël Deschemaker", role: "Level Designer & Narrative Designer", photo: "media/castor/team/yael.webp", linkedin: "https://www.linkedin.com/in/ya%C3%ABl-deschemaker/" },
         { name: "Tess Bornard", role: "Enviro/Props Artist", photo: null, linkedin: "https://www.linkedin.com/in/tess-bornard-1251bb3b3/" }
       ],
+      media: {
+        flow: [
+          { src: "media/castor/gallery/storyboard_1.webp", cap: { fr: "Storyboard du niveau, réalisé avec la concept artist (première version)", en: "Level storyboard, made with the concept artist (first version)" } },
+          { src: "media/castor/gallery/storyboard_2.webp", cap: { fr: "Storyboard du niveau, réalisé avec la concept artist (version finale)", en: "Level storyboard, made with the concept artist (final version)" } }
+        ],
+        layout: [{ src: "media/castor/gallery/layout_ps.webp", cap: { fr: "Réalisation d'un panneau de layout sur Photoshop", en: "Working on a layout panel in Photoshop" } }],
+        layoutWide: [
+          { src: "media/castor/gallery/layout_panel_20.webp", cap: { fr: "Panneau de layout 2.0 et sa légende", en: "Layout panel 2.0 with its legend" } },
+          { src: "media/castor/gallery/layout_panel_29.webp", cap: { fr: "Panneau de layout 2.9 et sa légende", en: "Layout panel 2.9 with its legend" } }
+        ],
+        layoutStrip: [
+          { src: "media/castor/gallery/layout_strip_1.webp", cap: { fr: "Layout final : terrain et eau", en: "Final layout: terrain and water" } },
+          { src: "media/castor/gallery/layout_strip_2.webp", cap: { fr: "Layout final : objets à collecter", en: "Final layout: collectibles" } },
+          { src: "media/castor/gallery/layout_strip_3.webp", cap: { fr: "Layout final : énigmes et événements", en: "Final layout: puzzles and events" } }
+        ],
+        blockout: [
+          { src: "media/castor/gallery/blockout_1.webp", cap: { fr: "Blockout sous Unreal Engine : premiers morceaux", en: "Blockout in Unreal Engine: first pieces" } },
+          { src: "media/castor/gallery/blockout_2.webp", cap: { fr: "Blockout sous Unreal Engine : fusion des morceaux", en: "Blockout in Unreal Engine: merging the pieces" } },
+          { src: "media/castor/gallery/blockout_3.webp", cap: { fr: "Blockout sous Unreal Engine : sections d'énigmes", en: "Blockout in Unreal Engine: puzzle sections" } },
+          { src: "media/castor/gallery/blockout_4.webp", cap: { fr: "Blockout sous Unreal Engine : niveau complet", en: "Blockout in Unreal Engine: complete level" } }
+        ],
+        blockoutB: [
+          { src: "media/castor/gallery/levelart_1.webp", cap: { fr: "Level art construit sur le blockout", en: "Level art built on top of the blockout" } },
+          { src: "media/castor/gallery/levelart_2.webp", cap: { fr: "Level art : vue dans l'éditeur", en: "Level art: in-editor view" } }
+        ],
+        qa: [{ src: "media/castor/gallery/qa_form.webp", cap: { fr: "Extrait du formulaire de retours de playtest", en: "Extract from the playtest feedback form" } }]
+      },
       texts: {
         titles: {
           molecular: { fr: "Layout", en: "Layout" },
