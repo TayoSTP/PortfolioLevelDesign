@@ -87,6 +87,47 @@ window.PORTFOLIO = {
         { name: "Yaël Deschemaker", role: "Level Designer & Narrative Designer", photo: "media/castor/team/yael.webp", linkedin: "https://www.linkedin.com/in/ya%C3%ABl-deschemaker/" },
         { name: "Tess Bornard", role: "Enviro/Props Artist", photo: null, linkedin: "https://www.linkedin.com/in/tess-bornard-1251bb3b3/" }
       ],
+      texts: {
+        titles: {
+          molecular: { fr: "Layout", en: "Layout" },
+          blockout: { fr: "Blockout", en: "Blockout" },
+          qa: { fr: "Sessions de QA & Playtest", en: "QA & Playtest Sessions" }
+        },
+        documentation: {
+          en: ["For this project, we used <b>Figma</b> for our documentation. It was my first time using this software for documentation specifically. It <b>eased collaboration</b> between <b>Game Art</b> and <b>Game Design</b>: part of the <b>2D assets</b> for the documentation and the game were made directly in Figma, which <b>saved time</b> when importing them."],
+          fr: ["Pour ce projet, nous avons utilisé <b>Figma</b> pour notre documentation. C'était la première fois que j'utilisais ce logiciel pour de la documentation. Il a <b>facilité le travail</b> entre le <b>Game Art</b> et le <b>Game Design</b> : une partie des <b>assets 2D</b> de la documentation et du jeu ont été réalisés directement dans Figma, ce qui nous a <b>fait gagner du temps</b> à l'import."]
+        },
+        flow: {
+          en: ["This project had <b>heavy narrative sections</b>. To begin, we worked with the <b>concept artist</b> on a <b>storyboard</b> that helped us build the <b>level flow</b> and its <b>events</b>. We knew what we wanted to happen in the level, and what could be <b>cut</b> if we ran out of time."],
+          fr: ["Ce projet comportait d'importantes <b>séquences narratives</b>. Pour commencer, nous avons travaillé avec la <b>concept artist</b> sur un <b>storyboard</b> qui nous a aidés à construire le <b>flow du niveau</b> et ses <b>événements</b>. Nous savions ce que nous voulions voir dans le niveau, et ce qui pouvait être <b>coupé</b> si le temps venait à manquer."]
+        },
+        molecular: {
+          en: ["My fellow level designer and I started by writing a few <b>level design situations</b> we found interesting. At first, they were only small <b>puzzles</b>, which we then linked to the concept artist's storyboard. We spent <b>3 to 4 days working on paper</b> only.",
+               "I was in charge of the <b>events</b> and <b>puzzle situations</b>, and we merged our work to create the <b>final layout</b>. Once we had a sketch of it, I made the final version in <b>Photoshop</b>."],
+          fr: ["L'autre level designer et moi avons commencé par écrire quelques <b>situations de level design</b> qui nous plaisaient. Au départ, ce n'étaient que de petites <b>énigmes</b>, que nous avons ensuite reliées au storyboard de la concept artist. Nous avons passé <b>3 à 4 jours à travailler uniquement sur papier</b>.",
+               "J'étais en charge des <b>événements</b> et des <b>situations d'énigmes</b>, et nous avons rassemblé nos travaux pour créer le <b>layout final</b>. Une fois son croquis terminé, j'en ai réalisé la version finale sur <b>Photoshop</b>."]
+        },
+        blockout: {
+          en: ["I handled the <b>blockout</b> of the game throughout the whole production. To start it earlier and hand pieces to the <b>level artists</b> as quickly as possible, we decided to <b>split the map</b> into a new piece at the end of every work session. Level art could start early, which allowed us to make several changes.",
+               "I then <b>merged the map piece by piece</b> over the course of the project. This also let us build <b>events on small maps</b> and blend them into the main level once they worked well."],
+          fr: ["J'ai réalisé le <b>blockout</b> du jeu tout au long de la production. Pour le commencer plus tôt et transmettre des morceaux aux <b>level artists</b> le plus vite possible, nous avons décidé de <b>découper la map</b> en un nouveau morceau à la fin de chaque session de travail. Le level art a ainsi pu démarrer tôt, ce qui nous a permis de faire plusieurs modifications.",
+               "J'ai ensuite <b>fusionné la map morceau par morceau</b> au fil du projet. Cela nous a aussi permis de créer des <b>événements sur de petites maps</b>, puis de les intégrer au niveau principal une fois qu'ils fonctionnaient bien."]
+        },
+        qa: {
+          en: ["For the first time on a project, we had the opportunity to organize <b>playtest sessions</b>. I contributed to the <b>playtest document</b>, mostly on the <b>level design questions</b> and on its <b>formalization</b>.",
+               "We ran <b>two sessions</b>, which really helped us spot the <b>issues in the blockout</b>. We watched every recording to understand where players struggled, and we <b>reworked almost all the puzzle sections</b>: some played out as we expected, others were much messier than we thought."],
+          fr: ["Pour la première fois sur un projet, nous avons pu organiser des <b>sessions de playtest</b>. J'ai participé au <b>document de playtest</b>, surtout sur les <b>questions de level design</b> et sur sa <b>formalisation</b>.",
+               "Nous en avons mené <b>deux</b>, qui nous ont vraiment aidés à repérer les <b>problèmes du blockout</b>. Nous avons regardé chaque enregistrement pour comprendre où les joueurs bloquaient, et nous avons <b>retravaillé presque toutes les énigmes</b> : certaines se sont déroulées comme prévu, d'autres étaient bien plus confuses que nous le pensions."]
+        },
+        learned: {
+          en: ["This was a very <b>challenging project</b> for me, as it was a game genre I was not very familiar with. I'm very grateful to have had the opportunity to work on a game like this."],
+          fr: ["Ce projet a été un vrai <b>défi</b> pour moi, car c'était un genre de jeu que je connaissais peu. Je suis très reconnaissant d'avoir eu l'occasion de travailler sur un jeu comme celui-ci."]
+        },
+        learnedList: {
+          en: ["work with new software such as <b>Figma</b> and <b>Draw.io</b>", "discover the <b>importance of playtests</b>", "have a great time working on a <b>co-op game</b>"],
+          fr: ["travailler avec de nouveaux logiciels comme <b>Figma</b> et <b>Draw.io</b>", "découvrir l'<b>importance des playtests</b>", "prendre beaucoup de plaisir à travailler sur un <b>jeu en coopération</b>"]
+        }
+      },
       context: {
         fr: "Plateformer narratif sous Unreal Engine, équipe de 14 personnes.",
         en: "Narrative platformer on Unreal Engine, team of 14 people."

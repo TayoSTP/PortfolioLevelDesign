@@ -309,34 +309,39 @@
     // 2. mes missions (bandeau aux couleurs du CV)
     h += '<section class="p-info grid-bg"><div class="p-roles"><h3>' + esc(t(D.ui.myRoles)) + "</h3>" + list(roles) + "</div></section>";
 
+    // textes propres au projet (p.texts) à la place du lorem ipsum ; titres propres (p.texts.titles)
+    const T = p.texts || {}, TT = T.titles || {};
+    const body = (k, ...lorem) => (T[k] ? text(...T[k][lang]) : text(...lorem));
+    const title = (k) => t(TT[k] || U[k]);
+
     // 5. documentation : moodboard + intentions (réf. Jedi DLC)
     h += '<section class="p-sec">' + secTitle(t(U.documentation), "right") +
-      '<div class="p-split rev">' + media("r4x3", t(U.moodboard)) + "<div>" + text(LOREM.p1) + list(LOREM.bullets) + text(LOREM.p3) + "</div></div></section>";
+      '<div class="p-split rev">' + media("r4x3", t(U.moodboard)) + "<div>" + (T.documentation ? body("documentation") : text(LOREM.p1) + list(LOREM.bullets) + text(LOREM.p3)) + "</div></div></section>";
 
     // 5 bis. document consultable dans la page (visionneuse PDF)
     h += '<section class="p-sec">' + secTitle(t(U.ldd), "center") + '<p class="p-thanks">' + esc(t(U.lddSub)) + "</p>" +
       pdfViewer(p.pdf || D.site.placeholderPdf, p.title) + "</section>";
 
     // 6. flow du niveau
-    h += '<section class="p-sec">' + secTitle(t(U.flow)) +
-      '<div class="p-split">' + "<div>" + text(LOREM.p1, LOREM.p2) + "</div>" + media("r16x9", t(U.flowCap)) + "</div></section>";
+    h += '<section class="p-sec">' + secTitle(title("flow")) +
+      '<div class="p-split">' + "<div>" + body("flow", LOREM.p1, LOREM.p2) + "</div>" + media("r16x9", t(U.flowCap)) + "</div></section>";
 
     // 7. moléculaire + layout (réf. Jedi DLC)
-    h += '<section class="p-sec">' + secTitle(t(U.molecular), "right") +
-      '<div class="p-split rev">' + media("r16x9", t(U.molecularCap)) + text(LOREM.p1, LOREM.p3) + "</div>" +
+    h += '<section class="p-sec">' + secTitle(title("molecular"), "right") +
+      '<div class="p-split rev">' + media("r16x9", t(U.molecularCap)) + body("molecular", LOREM.p1, LOREM.p3) + "</div>" +
       '<div class="p-full">' + media("r21x9", t(U.layoutCap)) + "</div></section>";
 
     // 8. blockout + playtests
-    h += '<section class="p-sec">' + secTitle(t(U.blockout)) +
-      '<div class="p-split">' + text(LOREM.p1, LOREM.p2, LOREM.p3) + '<div class="p-stack">' + media("r16x9") + media("r16x9") + "</div></div></section>";
+    h += '<section class="p-sec">' + secTitle(title("blockout")) +
+      '<div class="p-split">' + body("blockout", LOREM.p1, LOREM.p2, LOREM.p3) + '<div class="p-stack">' + media("r16x9") + media("r16x9") + "</div></div></section>";
 
     // 9. sessions QA (réf. Project GLOW)
-    h += '<section class="p-sec">' + secTitle(t(U.qa), "right") +
-      '<div class="p-split rev">' + media("r16x9", t(U.qaCap)) + text(LOREM.p1, LOREM.p2) + "</div></section>";
+    h += '<section class="p-sec">' + secTitle(title("qa"), "right") +
+      '<div class="p-split rev">' + media("r16x9", t(U.qaCap)) + body("qa", LOREM.p1, LOREM.p2) + "</div></section>";
 
     // 10. ce que j'ai appris
-    h += '<section class="p-sec p-learned">' + secTitle(t(U.learned), "center") + text(LOREM.p1) +
-      '<p class="p-allowed">' + esc(t(U.allowed)) + "</p>" + list(LOREM.bullets) + "</section>";
+    h += '<section class="p-sec p-learned">' + secTitle(t(U.learned), "center") + body("learned", LOREM.p1) +
+      '<p class="p-allowed">' + esc(t(U.allowed)) + "</p>" + list(T.learnedList ? T.learnedList[lang] : LOREM.bullets) + "</section>";
 
     // 11. équipe : membres réels (photo + LinkedIn) si fournis, sinon emplacements
     const members = p.team_members || (p.team > 1 ? Array.from({ length: Math.min(p.team - 1, 15) }, () => ({})) : []);
