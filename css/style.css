@@ -1104,3 +1104,10 @@ a.member:hover .member-in, a.member:focus-visible .member-in { color: var(--nigh
 }
 .car-stage.r-strip .car-count { top: 4px; font-size: 12px; }
 .car:focus-visible { outline: 2px dashed var(--violet); outline-offset: 4px; }
+
+/* zoom plein écran du global layout */
+.car-stage.r-strip .car-img { cursor: zoom-in; }
+.zoom { position: fixed; inset: 0; z-index: 1000; background: rgba(20, 12, 40, .92); display: flex; align-items: center; }
+.zoom-scroll { width: 100%; overflow-x: auto; overflow-y: hidden; }
+.zoom-scroll img { display: block; height: min(85vh, 711px); width: auto; max-width: none; margin: 0 auto; cursor: default; }
+.zoom-x { position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border: 2px solid #fff; background: var(--violet); color: #fff; font-size: 22px; cursor: pointer; }

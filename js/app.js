@@ -528,8 +528,24 @@
     if (e.target.closest(".tab")) $("#topbar").classList.remove("open");
   });
 
+  // zoom du global layout : clic sur l'image -> plein écran, défilement horizontal
+  const closeZoom = () => { const z = $(".zoom"); if (z) z.remove(); document.body.style.overflow = ""; };
+  document.addEventListener("click", (e) => {
+    const img = e.target.closest(".r-strip .car-img");
+    if (img) {
+      const z = document.createElement("div");
+      z.className = "zoom"; z.setAttribute("role", "dialog"); z.setAttribute("aria-modal", "true");
+      z.innerHTML = '<button class="zoom-x" type="button" aria-label="Close">✕</button><div class="zoom-scroll"><img src="' + img.src + '" alt="' + img.alt + '"></div>';
+      z.addEventListener("click", (ev) => { if (!ev.target.closest(".zoom-scroll img")) closeZoom(); });
+      const sc = z.querySelector(".zoom-scroll");
+      sc.addEventListener("wheel", (ev) => { if (Math.abs(ev.deltaY) > Math.abs(ev.deltaX)) { ev.preventDefault(); sc.scrollLeft += ev.deltaY; } }, { passive: false });
+      document.body.appendChild(z); document.body.style.overflow = "hidden"; z.querySelector(".zoom-x").focus();
+    }
+  });
+
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
+    closeZoom();
     const pop = $("#cv-pop");
     if (pop && !pop.hidden) { pop.hidden = true; const b = $(".cv-btn"); if (b) { b.setAttribute("aria-expanded", "false"); b.focus(); } }
   });
