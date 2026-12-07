@@ -51,7 +51,7 @@ window.PORTFOLIO = {
     {
       id: "castor-ecureuil",
       category: "professional",
-      title: "Castor et l'Écureuil",
+      title: "Le Castor et l'Écureuil",
       genre: { fr: "Plateformer narratif", en: "Narrative Platformer" },
       type: { fr: "Level Design", en: "Level Design" },
       duration: { fr: "5 semaines", en: "5 weeks" },
