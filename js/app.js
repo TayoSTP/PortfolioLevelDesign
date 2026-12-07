@@ -373,8 +373,8 @@
     h += '<section class="p-sec">' + secTitle(title("molecular"), "right") +
       '<div class="p-split rev">' + slot("layout", "r16x9", t(U.molecularCap)) + body("molecular", LOREM.p1, LOREM.p3) + "</div>" +
       '<div class="p-full">' + slot("layoutWide", "r21x9", "", true) + "</div>" +
-      (M.layoutStrip ? '<div class="p-full">' + slot("layoutStrip", "r-strip", "", true) + "</div>" : "") +
-      (M.layoutLegend ? '<div class="p-full p-legend">' + slot("layoutLegend", "r-legend", "", true) + "</div>" : "") + "</section>";
+      (M.layoutStrip ? '<div class="p-full p-gl">' + slot("layoutStrip", "r-strip", "", true) +
+        (M.layoutLegend ? slot("layoutLegend", "r-legend", "", true) : "") + "</div>" : "") + "</section>";
 
     // 8. blockout + playtests
     h += '<section class="p-sec">' + secTitle(title("blockout")) +
