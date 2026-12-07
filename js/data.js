@@ -54,13 +54,20 @@ window.PORTFOLIO = {
       title: "Castor et l'Écureuil",
       genre: { fr: "Plateformer narratif", en: "Narrative Platformer" },
       type: { fr: "Level Design", en: "Level Design" },
-      duration: { fr: "4 semaines", en: "4 weeks" },
+      duration: { fr: "5 semaines", en: "5 weeks" },
       date: { fr: "Juin", en: "June" }, // année à compléter
       myRole: { fr: "Level Designer", en: "Level Designer" },
       engine: "Unreal Engine",
       engineIcon: "unreal",
       team: 14,
-      cover: null, preview: null, logo: null, map: null,
+      cover: null, preview: null, map: null,
+      logo: "media/castor/logo.webp",
+      video: "media/castor/gameplay.mp4",
+      poster: "media/castor/poster.jpg",
+      pdf: {
+        file: "assets/docs/castor/LDD.pdf",
+        pages: Array.from({ length: 28 }, (_, i) => "assets/docs/castor/p" + (i + 1) + ".webp")
+      },
       context: {
         fr: "Plateformer narratif sous Unreal Engine, équipe de 14 personnes.",
         en: "Narrative platformer on Unreal Engine, team of 14 people."

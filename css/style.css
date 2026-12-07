@@ -1078,3 +1078,4 @@ html, body { overflow-x: hidden; overflow-x: clip; } /* clip garde le bandeau «
 .pi-badge { display: inline-block; width: 30px; height: 30px; flex: none; font-size: 11px; }
 @media (max-width: 760px) { .p-facts { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 380px) { .p-facts { grid-template-columns: 1fr; } }
+.p-logo:has(img) { border: 0; background: none; } /* vrai logo : pas de cadre */

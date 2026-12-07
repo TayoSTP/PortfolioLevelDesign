@@ -166,7 +166,7 @@
     const val = (x) => (x ? (typeof x === "object" ? t(x) : x) : t(U.tbd));
     const logo = p.logo ? '<img src="' + esc(p.logo) + '" alt="">' : '<span>' + esc(t(D.ui.banner.logo)) + "</span>";
     const video = p.video || p.preview
-      ? '<video class="ph-video" controls playsinline preload="metadata" src="' + esc(p.video || p.preview) + '"></video>'
+      ? '<video class="ph-video" controls playsinline preload="metadata"' + (p.poster ? ' poster="' + esc(p.poster) + '"' : "") + ' src="' + esc(p.video || p.preview) + '"></video>'
       : placeholder(t(U.videoTodo), "fill");
     const item = (icon, label, value, extra) =>
       '<div class="pi-item"><span class="pi-label"><svg viewBox="0 0 24 24" aria-hidden="true">' + ICON[icon] + "</svg>" + esc(t(label)) + "</span>" +
