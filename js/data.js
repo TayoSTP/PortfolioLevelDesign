@@ -103,7 +103,8 @@ window.PORTFOLIO = {
           { src: "media/castor/gallery/layout_panel_28.webp", cap: { fr: "Panneau de layout 2.8 et sa légende", en: "Layout panel 2.8 with its legend" } },
           { src: "media/castor/gallery/layout_panel_29.webp", cap: { fr: "Panneau de layout 2.9 et sa légende", en: "Layout panel 2.9 with its legend" } }
         ],
-        layoutStrip: [{ src: "media/castor/gallery/layout_gpe.webp", cap: { fr: "Layout global du niveau et sa légende", en: "Global layout of the level with its legend" } }],
+        layoutStrip: [{ src: "media/castor/gallery/layout_gpe.webp", cap: { fr: "Layout global du niveau", en: "Global layout of the level" } }],
+        layoutLegend: [{ src: "media/castor/gallery/layout_legend.webp", cap: { fr: "Légende du layout global", en: "Global layout legend" } }],
         blockout: [
           { src: "media/castor/gallery/blockout_1.webp", cap: { fr: "Blockout sous Unreal Engine : premiers morceaux", en: "Blockout in Unreal Engine: first pieces" } },
           { src: "media/castor/gallery/blockout_2.webp", cap: { fr: "Blockout sous Unreal Engine : fusion des morceaux", en: "Blockout in Unreal Engine: merging the pieces" } },

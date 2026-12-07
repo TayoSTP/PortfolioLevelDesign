@@ -345,7 +345,7 @@
     const title = (k) => t(TT[k] || U[k]);
     // encart média : image(s) du projet (p.media[k]) sinon emplacement ; plusieurs images = carrousel
     const M = p.media || {};
-    const slot = (k, cls, cap) => {
+    const slot = (k, cls, cap, nocap) => {  // nocap : légendes gardées en alt, pas affichées
       const imgs = M[k];
       if (!imgs || !imgs.length) return media(cls, cap);
       const list = imgs.map((i) => ({ src: i.src, cap: i.cap ? t(i.cap) : cap || "" }));
@@ -357,7 +357,7 @@
         : "";
       return '<figure class="p-fig car"' + (list.length > 1 ? ' tabindex="0" data-imgs="' + esc(JSON.stringify(list)) + '"' : "") + ">" +
         '<div class="car-stage ' + cls + '">' + first + nav + "</div>" +
-        (list[0].cap ? "<figcaption>" + esc(list[0].cap) + "</figcaption>" : "") + "</figure>";
+        (list[0].cap && !nocap ? "<figcaption>" + esc(list[0].cap) + "</figcaption>" : "") + "</figure>";
     };
 
     // 5. documentation + LDD fusionnés : texte puis visionneuse PDF
@@ -372,8 +372,9 @@
     // 7. moléculaire + layout (réf. Jedi DLC)
     h += '<section class="p-sec">' + secTitle(title("molecular"), "right") +
       '<div class="p-split rev">' + slot("layout", "r16x9", t(U.molecularCap)) + body("molecular", LOREM.p1, LOREM.p3) + "</div>" +
-      '<div class="p-full">' + slot("layoutWide", "r21x9", t(U.layoutCap)) + "</div>" +
-      (M.layoutStrip ? '<div class="p-full">' + slot("layoutStrip", "r-strip") + "</div>" : "") + "</section>";
+      '<div class="p-full">' + slot("layoutWide", "r21x9", "", true) + "</div>" +
+      (M.layoutStrip ? '<div class="p-full">' + slot("layoutStrip", "r-strip", "", true) + "</div>" : "") +
+      (M.layoutLegend ? '<div class="p-full p-legend">' + slot("layoutLegend", "r-legend", "", true) + "</div>" : "") + "</section>";
 
     // 8. blockout + playtests
     h += '<section class="p-sec">' + secTitle(title("blockout")) +
