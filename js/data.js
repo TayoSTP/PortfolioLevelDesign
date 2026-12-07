@@ -60,7 +60,7 @@ window.PORTFOLIO = {
       engine: "Unreal Engine",
       engineIcon: "unreal",
       team: 14,
-      cover: null, preview: null, map: null,
+      cover: "media/castor/cover.webp", preview: null, map: null,
       logo: "media/castor/logo.webp",
       video: "media/castor/gameplay.mp4",
       poster: "media/castor/poster.jpg",
