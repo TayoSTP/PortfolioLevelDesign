@@ -18,7 +18,7 @@ window.PORTFOLIO = {
       fr: "Calme - Méticuleux - Pragmatique - Honnête - Ponctuel",
       en: "Calm - Meticulous - Pragmatic - Honest - Punctual"
     },
-    introVideo: "media/intro.mp4", // vidéo d'accueil (optionnelle)
+    introVideo: "media/intro.mp4?v=202612080004", // vidéo d'accueil (optionnelle)
     /* PDF affiché dans la visionneuse des pages projet (document provisoire).
        file  : le PDF d'origine (lien « Ouvrir le PDF »)
        pages : une image par page (affichage rapide, compatible téléphone).
