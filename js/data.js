@@ -54,7 +54,9 @@ window.PORTFOLIO = {
       title: "Castor et l'Écureuil",
       genre: { fr: "Plateformer narratif", en: "Narrative Platformer" },
       type: { fr: "Level Design", en: "Level Design" },
-      duration: { fr: "Juin – 4 semaines", en: "June – 4 weeks" },
+      duration: { fr: "4 semaines", en: "4 weeks" },
+      date: { fr: "Juin", en: "June" }, // année à compléter
+      myRole: { fr: "Level Designer", en: "Level Designer" },
       engine: "Unreal Engine",
       engineIcon: "unreal",
       team: 14,
@@ -82,10 +84,13 @@ window.PORTFOLIO = {
     {
       id: "fury-rogue",
       category: "professional",
+      wip: true,
       title: "MadMax: Fury Rogue",
       genre: { fr: "Rogue", en: "Rogue" },
       type: { fr: "Level Design", en: "Level Design" },
-      duration: { fr: "Février – 3 semaines", en: "February – 3 weeks" },
+      duration: { fr: "3 semaines", en: "3 weeks" },
+      date: { fr: "Février", en: "February" },
+      myRole: { fr: "Level Designer", en: "Level Designer" },
       engine: "Unity",
       engineIcon: "unity",
       team: 15,
@@ -110,10 +115,13 @@ window.PORTFOLIO = {
     {
       id: "hellstorm",
       category: "professional",
+      wip: true,
       title: "HellStorm",
       genre: { fr: "Arcade Racer", en: "Arcade Racer" },
       type: { fr: "Lead Game Designer – Level Design", en: "Lead Game Designer – Level Design" },
-      duration: { fr: "Novembre – 3 semaines", en: "November – 3 weeks" },
+      duration: { fr: "3 semaines", en: "3 weeks" },
+      date: { fr: "Novembre", en: "November" },
+      myRole: { fr: "Lead Game Designer – Level Designer", en: "Lead Game Designer – Level Designer" },
       engine: "Unreal Engine",
       engineIcon: "unreal",
       team: 14,
@@ -138,6 +146,7 @@ window.PORTFOLIO = {
     {
       id: "cs2-map",
       category: "personal",
+      wip: true,
       title: "Counter-Strike 2 Map",
       genre: { fr: "FPS compétitif", en: "Competitive FPS" },
       type: { fr: "Map multijoueur (Deathmatch)", en: "Multiplayer map (Deathmatch)" },
@@ -176,6 +185,7 @@ window.PORTFOLIO = {
     {
       id: "gamejam-fast-fps",
       category: "personal",
+      wip: true,
       title: "Game Jam",
       genre: { fr: "Fast FPS", en: "Fast FPS" },
       type: { fr: "Level Design – Game Jam", en: "Level Design – Game Jam" },
@@ -196,6 +206,7 @@ window.PORTFOLIO = {
     {
       id: "gamejam-beat-em-up",
       category: "personal",
+      wip: true,
       title: "Game Jam",
       genre: { fr: "Beat'em Up", en: "Beat'em Up" },
       type: { fr: "Level Design – Game Jam", en: "Level Design – Game Jam" },
@@ -216,6 +227,7 @@ window.PORTFOLIO = {
     {
       id: "indiana-jones",
       category: "exercise",
+      wip: true,
       title: "Exercice Indiana Jones",
       genre: { fr: "À compléter", en: "To be completed" },
       type: { fr: "Exercice de Level Design", en: "Level Design exercise" },
@@ -235,6 +247,7 @@ window.PORTFOLIO = {
     {
       id: "exercice-control",
       category: "exercise",
+      wip: true,
       title: "Exercice Control",
       genre: { fr: "À compléter", en: "To be completed" },
       type: { fr: "Exercice de Level Design", en: "Level Design exercise" },
@@ -254,6 +267,7 @@ window.PORTFOLIO = {
     {
       id: "exercice-thief",
       category: "exercise",
+      wip: true,
       title: "Exercice Thief",
       genre: { fr: "À compléter", en: "To be completed" },
       type: { fr: "Exercice de Level Design", en: "Level Design exercise" },
@@ -346,6 +360,12 @@ window.PORTFOLIO = {
     cvPrint: { fr: "CV - Version Imprimable", en: "CV - Printable Version" },
     page: {
       description: { fr: "Description", en: "Description" },
+      date: { fr: "Date", en: "Date" },
+      myRole: { fr: "Mon rôle", en: "My role" },
+      teamOf: { fr: "personnes", en: "people" },
+      teamOne: { fr: "personne", en: "person" },
+      tbd: { fr: "À compléter", en: "To be completed" },
+      videoTodo: { fr: "Vidéo du projet à ajouter", en: "Project video to be added" },
       ldd: { fr: "Level Design Document", en: "Level Design Document" },
       lddSub: { fr: "Consultez le document directement ci-dessous :", en: "You can have a look at the document right here:" },
       openPdf: { fr: "Ouvrir le PDF", en: "Open the PDF" },

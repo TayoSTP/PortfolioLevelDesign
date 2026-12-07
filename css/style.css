@@ -995,3 +995,86 @@ main {
   .tabs { display: none; flex: 1 1 100%; flex-direction: column; align-items: flex-start; order: 5; padding-top: 6px; }
   .topbar.open .tabs { display: flex; }
 }
+
+/* ==========================================================
+   Accueil : vidéo principale sur toute la largeur de l'écran
+   ========================================================== */
+html, body { overflow-x: hidden; overflow-x: clip; } /* clip garde le bandeau « sticky » ; hidden = repli */
+.hero-video {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);       /* sort du conteneur centré, quelle que soit la largeur */
+  aspect-ratio: 16 / 9;
+  max-height: calc(100vh - var(--topbar-h));
+  max-height: calc(100svh - var(--topbar-h)); /* jamais plus haute que l'écran (paysage, grands écrans) */
+  border-left: 0;
+  border-right: 0;
+}
+@media (max-width: 900px) { .hero-video { max-height: calc(100svh - 70px); } }
+
+/* ==========================================================
+   Pages projet : titre + logo, vidéo, encart d'infos
+   ========================================================== */
+.p-head { display: flex; align-items: center; gap: clamp(14px, 2.5vw, 28px); margin: 4px 0 24px; }
+.p-head h1 {
+  margin: 0;
+  font-family: var(--f-title);
+  font-weight: 700;
+  font-size: clamp(36px, 6vw, 68px);
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--night);
+}
+.p-logo {
+  flex: none;
+  width: clamp(64px, 9vw, 104px);
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--night);
+  background: var(--white);
+  overflow: hidden;
+  font-family: var(--f-title);
+  font-weight: 600;
+  font-size: clamp(12px, 1.4vw, 15px);
+  text-align: center;
+  line-height: 1.1;
+  color: var(--violet);
+}
+.p-logo img { width: 100%; height: 100%; object-fit: contain; }
+.p-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border: 3px solid var(--night);
+  background: var(--night);
+  overflow: hidden;
+}
+.ph-video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
+.p-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px 28px;
+  margin: 24px 0 48px;
+  padding: 22px clamp(16px, 3vw, 30px);
+  background: rgba(255, 255, 255, .92);
+  border: 2px solid var(--night);
+  border-left: 6px solid var(--violet);
+  box-shadow: 5px 5px 0 var(--lilac);
+}
+.pi-item { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.pi-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--f-title);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--violet);
+}
+.pi-label svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pi-value { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; line-height: 1.35; }
+.pi-badge { display: inline-block; width: 30px; height: 30px; flex: none; font-size: 11px; }
+@media (max-width: 760px) { .p-facts { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 380px) { .p-facts { grid-template-columns: 1fr; } }

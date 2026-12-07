@@ -152,19 +152,35 @@
     main.innerHTML = sectionTitle(t(D.ui[cat])) + grid(D.projects.filter((p) => p.category === cat));
   }
 
-  /* bandeau projet : retravail du bandeau violet fourni (logo, titre, genre, type, durée, map) */
-  function banner(p) {
-    const logo = p.logo
-      ? '<img src="' + esc(p.logo) + '" alt="" style="position:absolute;inset:14%;width:72%;height:72%;object-fit:contain">'
-      : "<span>" + esc(t(D.ui.banner.logo)) + "</span>";
-    const engineMark = '<span style="display:inline-block;vertical-align:middle;width:1.4em;height:1.4em;margin-left:.4em">' + engineBadge(p, "#fefefe") + "</span>";
-    return '<header class="banner grid-bg"><div class="banner-in">' +
-      '<div class="banner-left"><div class="logo">' + badgeEmpty("#fefefe") + logo + "</div><div>" +
-      "<h1>" + esc(p.title) + "</h1>" +
-      '<span class="line">' + esc(t(p.genre)) + "</span>" +
-      '<span class="line">' + esc(t(p.type)) + "</span>" +
-      '<span class="line">' + esc(t(p.duration)) + engineMark + "</span></div></div>" +
-      '<div class="banner-right">' + (p.map ? '<img src="' + esc(p.map) + '" alt="">' : placeholder(t(D.ui.banner.map))) + "</div></div></header>";
+  /* en-tête de page projet (réf. Fury Rogue de M. Gimenez) : titre + logo, vidéo, encart d'infos */
+  const ICON = {
+    genre: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+    engine: '<path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/>',
+    team: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.7 3.5 2.6 3.5 5.7"/>',
+    duration: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    role: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',
+    date: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M12 14h2M8 17h2"/>'
+  };
+  function projectHead(p) {
+    const U = D.ui.page;
+    const val = (x) => (x ? (typeof x === "object" ? t(x) : x) : t(U.tbd));
+    const logo = p.logo ? '<img src="' + esc(p.logo) + '" alt="">' : '<span>' + esc(t(D.ui.banner.logo)) + "</span>";
+    const video = p.video || p.preview
+      ? '<video class="ph-video" controls playsinline preload="metadata" src="' + esc(p.video || p.preview) + '"></video>'
+      : placeholder(t(U.videoTodo), "fill");
+    const item = (icon, label, value, extra) =>
+      '<div class="pi-item"><span class="pi-label"><svg viewBox="0 0 24 24" aria-hidden="true">' + ICON[icon] + "</svg>" + esc(t(label)) + "</span>" +
+      '<span class="pi-value">' + (extra || "") + esc(value) + "</span></div>";
+    return '<header class="p-head"><div class="p-logo">' + logo + "</div><h1>" + esc(p.title) + "</h1></header>" +
+      '<div class="p-video">' + video + "</div>" +
+      '<section class="p-facts" aria-label="' + esc(t(D.ui.infos)) + '">' +
+        item("genre", U.genre, val(p.genre)) +
+        item("engine", U.engine, val(p.engine), '<span class="pi-badge">' + engineBadge(p, "#1e0e3b") + "</span>") +
+        item("team", U.team, p.team == null ? t(U.tbd) : p.team + " " + t(p.team > 1 ? U.teamOf : U.teamOne)) +
+        item("duration", U.duration, val(p.duration)) +
+        item("role", U.myRole, val(p.myRole)) +
+        item("date", U.date, val(p.date)) +
+      "</section>";
   }
 
   /* ---------- page projet ----------
@@ -285,7 +301,7 @@
     const pill = (label, value, extra) =>
       '<div class="pill-box"><span class="pill-label">' + esc(label) + '</span><span class="pill">' + (extra || "") + esc(value) + "</span></div>";
 
-    let h = '<a class="back" href="' + back.route + '">' + esc(t(D.ui.back)) + "</a>" + banner(p);
+    let h = '<a class="back" href="' + back.route + '">' + esc(t(D.ui.back)) + "</a>" + projectHead(p);
 
     // 1. description + trailer (réf. Jedi DLC)
     h += '<section class="p-intro"><div>' + secTitle(t(U.description)) + text(LOREM.p1, LOREM.p2) + "</div>" +
