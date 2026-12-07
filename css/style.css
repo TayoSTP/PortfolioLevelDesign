@@ -1081,3 +1081,8 @@ html, body { overflow-x: hidden; overflow-x: clip; } /* clip garde le bandeau «
 .p-art { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 3px solid var(--night); }
 .p-info { grid-template-columns: 1fr; }
 .p-intro + .p-info { margin-top: 40px; }
+a.member { display: block; text-decoration: none; color: inherit; }
+.member-photo { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border: 2px solid var(--night); }
+.member-in { display: block; margin-top: 4px; font-family: var(--f-title); font-weight: 700; font-size: 14px; color: var(--violet); }
+a.member:hover .member-card, a.member:focus-visible .member-card { background: var(--lilac); }
+a.member:hover .member-in, a.member:focus-visible .member-in { color: var(--night); }

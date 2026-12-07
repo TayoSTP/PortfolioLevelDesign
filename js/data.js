@@ -72,6 +72,21 @@ window.PORTFOLIO = {
         fr: "<b>Le Castor & l'Écureuil</b> est un <b>puzzle platformer coopératif</b> dans lequel un <b>castor</b> et un <b>écureuil</b> doivent <b>s'entraider</b> pour traverser une <b>forêt ravagée</b> par l'activité humaine.",
         en: "<b>Le Castor & l'Écureuil</b> is a <b>cooperative puzzle platformer</b> where a <b>beaver</b> and a <b>squirrel</b> must <b>help each other</b> to cross a <b>forest ravaged</b> by human activity."
       },
+      team_members: [
+        { name: "Mylène Ha-Poidevin", role: "Character Artist", photo: "media/castor/team/mylene.webp", linkedin: "https://www.linkedin.com/in/mylene-ha-poidevin/" },
+        { name: "Allan Goniak", role: "Enviro/Props Artist & Texture Artist", photo: "media/castor/team/allan.webp", linkedin: "https://www.linkedin.com/in/allan-goniak-267044307/" },
+        { name: "Anaïs Lacoste", role: null, photo: "media/castor/team/anais.webp", linkedin: "https://www.linkedin.com/in/ana%C3%AFs-lacoste-891315225/" },
+        { name: "Chloé Stagnitto", role: "Enviro/Props Artist", photo: "media/castor/team/chloe.webp", linkedin: "https://www.linkedin.com/in/chlo%C3%A9-stagnitto-0aa837345/" },
+        { name: "Clémentine Guillaume", role: "Concept Artist & Character Artist", photo: "media/castor/team/clementine.webp", linkedin: "https://www.linkedin.com/in/clementine-guillaume-545ab522a/" },
+        { name: "Guillaume Soyez-Martin", role: "Creative Director, System Designer & Narrative Designer", photo: "media/castor/team/guillaume.webp", linkedin: "https://www.linkedin.com/in/guillaume-soyez-martin-71a863253/" },
+        { name: "Maëlys Monfort", role: "Concept Artist", photo: "media/castor/team/maelys.webp", linkedin: "https://www.linkedin.com/in/ma%C3%ABlysmonfort/" },
+        { name: "Manon Lebert", role: "Level Artist", photo: "media/castor/team/manon.webp", linkedin: "https://www.linkedin.com/in/manon-lebert-4a0602385/" },
+        { name: "Nicolas Rigaudie", role: "Technical Designer & Programming", photo: "media/castor/team/nicolas.webp", linkedin: "https://www.linkedin.com/in/nicolas-rigaudie-9bba28291/" },
+        { name: "Thibault Merle", role: "Producer", photo: "media/castor/team/thibault.webp", linkedin: "https://www.linkedin.com/in/thibault-merle-946187311/" },
+        { name: "Thomas Meynaud", role: "Enviro/Props Artist", photo: "media/castor/team/thomas.webp", linkedin: "https://www.linkedin.com/in/thomas-meynaud-b1004730a/" },
+        { name: "Yaël Deschemaker", role: "Level Designer & Narrative Designer", photo: "media/castor/team/yael.webp", linkedin: "https://www.linkedin.com/in/ya%C3%ABl-deschemaker/" },
+        { name: "Tess Bornard", role: "Enviro/Props Artist", photo: null, linkedin: "https://www.linkedin.com/in/tess-bornard-1251bb3b3/" }
+      ],
       context: {
         fr: "Plateformer narratif sous Unreal Engine, équipe de 14 personnes.",
         en: "Narrative platformer on Unreal Engine, team of 14 people."

@@ -309,9 +309,6 @@
     // 2. mes missions (bandeau aux couleurs du CV)
     h += '<section class="p-info grid-bg"><div class="p-roles"><h3>' + esc(t(D.ui.myRoles)) + "</h3>" + list(roles) + "</div></section>";
 
-    // 4. contexte du jeu
-    h += '<section class="p-sec">' + secTitle(t(U.context)) + text(LOREM.p1) + "</section>";
-
     // 5. documentation : moodboard + intentions (réf. Jedi DLC)
     h += '<section class="p-sec">' + secTitle(t(U.documentation), "right") +
       '<div class="p-split rev">' + media("r4x3", t(U.moodboard)) + "<div>" + text(LOREM.p1) + list(LOREM.bullets) + text(LOREM.p3) + "</div></div></section>";
@@ -341,14 +338,18 @@
     h += '<section class="p-sec p-learned">' + secTitle(t(U.learned), "center") + text(LOREM.p1) +
       '<p class="p-allowed">' + esc(t(U.allowed)) + "</p>" + list(LOREM.bullets) + "</section>";
 
-    // 11. équipe (réf. Project GLOW) : uniquement pour les projets à plusieurs
-    if (p.team && p.team > 1) {
-      const n = Math.min(p.team - 1, 15);
+    // 11. équipe : membres réels (photo + LinkedIn) si fournis, sinon emplacements
+    const members = p.team_members || (p.team > 1 ? Array.from({ length: Math.min(p.team - 1, 15) }, () => ({})) : []);
+    if (members.length) {
       h += '<section class="p-sec">' + secTitle(t(U.myTeam), "center") + '<p class="p-thanks">' + esc(t(U.thanks)) + "</p>" +
-        '<div class="p-full">' + media("r21x9") + "</div>" +
-        '<div class="p-team">' + Array.from({ length: n }, () =>
-          '<div class="member">' + placeholder("", "p-ph r1x1") + '<div class="member-card"><span class="member-name">' + esc(t(U.name)) +
-          '</span><span class="member-role">' + esc(t(U.role)) + "</span></div></div>").join("") + "</div></section>";
+        '<div class="p-team">' + members.map((m) => {
+          const photo = m.photo ? '<img class="member-photo" src="' + esc(m.photo) + '" alt="' + esc(m.name) + '" loading="lazy">' : placeholder("", "p-ph r1x1");
+          const card = '<div class="member-card"><span class="member-name">' + esc(m.name || t(U.name)) + '</span><span class="member-role">' + esc(m.role || t(U.role)) + "</span>" +
+            (m.linkedin ? '<span class="member-in">LinkedIn ↗</span>' : "") + "</div>";
+          return m.linkedin
+            ? '<a class="member" href="' + esc(m.linkedin) + '" target="_blank" rel="noopener" aria-label="' + esc(m.name) + ' – LinkedIn">' + photo + card + "</a>"
+            : '<div class="member">' + photo + card + "</div>";
+        }).join("") + "</div></section>";
     }
 
     if (p.links && p.links.length) {
