@@ -297,26 +297,17 @@
     const U = D.ui.page;
     const back = D.tabs.find((x) => x.id === p.category);
     const roles = p.roles && p.roles.length ? p.roles.map((r) => t(r)) : LOREM.bullets;
-    const team = p.team == null ? "?" : p.team;
-    const pill = (label, value, extra) =>
-      '<div class="pill-box"><span class="pill-label">' + esc(label) + '</span><span class="pill">' + (extra || "") + esc(value) + "</span></div>";
-
     let h = '<a class="back" href="' + back.route + '">' + esc(t(D.ui.back)) + "</a>" + projectHead(p);
 
-    // 1. description + trailer (réf. Jedi DLC)
-    h += '<section class="p-intro"><div>' + secTitle(t(U.description)) + text(LOREM.p1, LOREM.p2) + "</div>" +
-      "<div>" + media("r16x9", t(U.trailer)) + "</div></section>";
+    // 1. description + key art (réf. Jedi DLC)
+    const art = p.cover
+      ? '<figure class="p-fig"><img class="p-art" src="' + esc(p.cover) + '" alt="' + esc(p.title) + ' – Key art" loading="lazy"><figcaption>' + esc(t(U.keyart)) + "</figcaption></figure>"
+      : media("r16x9", t(U.trailer));
+    h += '<section class="p-intro"><div>' + secTitle(t(U.description)) + (p.description ? text(t(p.description)) : text(LOREM.p1, LOREM.p2)) + "</div>" +
+      "<div>" + art + "</div></section>";
 
-    // 2. galerie de captures
-    h += '<section class="p-gallery">' + media("r16x9") + media("r4x3") + media("r4x3") + "</section>";
-
-    // 3. bandeau infos : missions / genre / durée / équipe / moteur (réf. Jedi DLC, aux couleurs du CV)
-    h += '<section class="p-info grid-bg"><div class="p-roles"><h3>' + esc(t(D.ui.myRoles)) + "</h3>" + list(roles) + "</div>" +
-      '<div class="p-pills">' +
-        pill(t(U.genre), t(p.genre)) + pill(t(U.duration), t(p.duration)) +
-        pill(t(U.team), team + " " + t(U.people)) +
-        pill(t(U.engine), p.engine || "?", '<span class="pill-badge">' + engineBadge(p, "#fefefe") + "</span>") +
-      "</div></section>";
+    // 2. mes missions (bandeau aux couleurs du CV)
+    h += '<section class="p-info grid-bg"><div class="p-roles"><h3>' + esc(t(D.ui.myRoles)) + "</h3>" + list(roles) + "</div></section>";
 
     // 4. contexte du jeu
     h += '<section class="p-sec">' + secTitle(t(U.context)) + text(LOREM.p1) + "</section>";

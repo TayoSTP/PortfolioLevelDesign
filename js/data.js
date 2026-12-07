@@ -68,6 +68,10 @@ window.PORTFOLIO = {
         file: "assets/docs/castor/LDD.pdf",
         pages: Array.from({ length: 28 }, (_, i) => "assets/docs/castor/p" + (i + 1) + ".webp")
       },
+      description: {
+        fr: "<b>Le Castor & l'Écureuil</b> est un <b>puzzle platformer coopératif</b> dans lequel un <b>castor</b> et un <b>écureuil</b> doivent <b>s'entraider</b> pour traverser une <b>forêt ravagée</b> par l'activité humaine.",
+        en: "<b>Le Castor & l'Écureuil</b> is a <b>cooperative puzzle platformer</b> where a <b>beaver</b> and a <b>squirrel</b> must <b>help each other</b> to cross a <b>forest ravaged</b> by human activity."
+      },
       context: {
         fr: "Plateformer narratif sous Unreal Engine, équipe de 14 personnes.",
         en: "Narrative platformer on Unreal Engine, team of 14 people."
@@ -77,7 +81,8 @@ window.PORTFOLIO = {
         { fr: "<b>Création</b> et <b>formalisation</b> du <b>Level Design Document</b>", en: "<b>Creation</b> and <b>formalization</b> of the <b>Level Design Document</b>" },
         { fr: "En charge du <b>blocking</b> et de ses <b>modifications</b> après plusieurs sessions de QA", en: "In charge of the <b>blocking</b> and <b>modifications</b> after various QA sessions" },
         { fr: "<b>Conception</b> de <b>cinématiques</b> in game et out game", en: "<b>Conception</b> of <b>cinematics</b> in game and out game" },
-        { fr: "Formalisation du <b>Game Design Document</b>", en: "<b>Game Design Document</b> formalisation" }
+        { fr: "Formalisation du <b>Game Design Document</b>", en: "<b>Game Design Document</b> formalisation" },
+        { fr: "<b>Gestion de version</b> du projet sur <b>GitHub</b> via le logiciel <b>Fork</b>", en: "<b>Version control</b> of the project on <b>GitHub</b> using the <b>Fork</b> client" }
       ],
       sections: [
         { title: { fr: "Vue d'ensemble", en: "Overview" } },
@@ -382,6 +387,7 @@ window.PORTFOLIO = {
       page: { fr: "Page", en: "Page" },
       prevProject: { fr: "Projet précédent", en: "Previous project" },
       nextProject: { fr: "Projet suivant", en: "Next project" },
+      keyart: { fr: "Key art", en: "Key art" },
       trailer: { fr: "Trailer du projet", en: "Project trailer" },
       genre: { fr: "Genre", en: "Genre" },
       duration: { fr: "Durée", en: "Duration" },

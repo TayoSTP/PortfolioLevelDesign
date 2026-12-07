@@ -732,7 +732,7 @@ main {
   font-weight: 700;
   font-size: 28px;
 }
-.p-info b { color: var(--white); text-decoration: underline; text-decoration-color: var(--lilac); text-underline-offset: 3px; }
+.p-info b { color: #e9d9f7; } /* lilas éclairci : lisible sur le violet */
 .p-info .p-list li::before { color: var(--lilac); }
 .p-pills { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-content: start; }
 .pill-box { display: flex; flex-direction: column; align-items: stretch; gap: 6px; text-align: center; }
@@ -771,7 +771,7 @@ main {
 .p-full { margin-top: 24px; }
 
 .p-learned { max-width: 820px; margin-left: auto; margin-right: auto; }
-.p-allowed { margin: 18px 0 4px; font-family: var(--f-title); font-weight: 700; font-size: 22px; text-decoration: underline; text-decoration-color: var(--lilac); text-underline-offset: 4px; }
+.p-allowed { margin: 18px 0 4px; font-family: var(--f-title); font-weight: 700; font-size: 22px; color: var(--violet); }
 .p-thanks { text-align: center; margin: -8px 0 18px; }
 
 /* équipe */
@@ -796,8 +796,7 @@ main {
   font-family: var(--f-title);
   font-weight: 700;
   font-size: 19px;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  color: var(--violet);
 }
 .member-role { display: block; font-size: 15px; }
 
@@ -1079,3 +1078,6 @@ html, body { overflow-x: hidden; overflow-x: clip; } /* clip garde le bandeau «
 @media (max-width: 760px) { .p-facts { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 380px) { .p-facts { grid-template-columns: 1fr; } }
 .p-logo:has(img) { border: 0; background: none; } /* vrai logo : pas de cadre */
+.p-art { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 3px solid var(--night); }
+.p-info { grid-template-columns: 1fr; }
+.p-intro + .p-info { margin-top: 40px; }
